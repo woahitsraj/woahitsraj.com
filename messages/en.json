@@ -19,11 +19,11 @@
 	"home_eyebrow": "Hi! I'm",
 	"home_subtitle": "Full-stack developer",
 	"home_about_heading": "About",
-	"home_about_p1_before": "I'm a developer currently at ",
-	"home_about_p1_after": ". I'm experienced in React/Svelte and TypeScript, but I'm always learning new things. For me programming isn't just a career, it's been a lifelong hobby.",
-	"home_about_p2": "I attend development-related meetups and conferences, listen to development podcasts, and I am always keen to try new things, which got me hooked on React and Svelte early.",
-	"home_about_p3": "I'm an American 🇺🇸 and Canadian 🇨🇦 citizen, but currently I call Sweden 🇸🇪 my home.",
-	"home_about_p4": "I'm a strong believer in long periods of undistracted \"deep work\" to get things done. I speak English natively, and I speak Japanese 🇯🇵 and Swedish 🇸🇪 at conversational fluency.",
+	"home_about_p1_before": "I'm a Developer and Product Engineer currently at ",
+	"home_about_p1_after": ". I'm experienced in React/Svelte and TypeScript. For me programming isn't just a career, it's been a lifelong hobby.",
+	"home_about_p2": "I also love film 🎬, literature 📚, video games 🎮, rock climbing 🧗, travel ✈️, languages 🗣️, and am curious about almost every other fascinating part of this wonderful world.",
+	"home_about_p3": "I'm an American 🇺🇸 and Canadian 🇨🇦 citizen, and I've lived in both those countries, Sweden 🇸🇪, and Japan 🇯🇵.",
+	"home_about_p4": "I speak English natively, and I speak Japanese 🇯🇵 and Swedish 🇸🇪 at conversational fluency and I'm learning Spanish 🇪🇸.",
 	"home_skills_heading": "Skills",
 	"home_skills_programming_languages": "Programming Languages",
 	"home_skills_programming_languages_list": "TypeScript, JavaScript, HTML, CSS, Bash",
@@ -80,5 +80,7 @@
 	"error_not_found_title": "Page Not Found",
 	"error_generic_title": "Something Went Wrong",
 	"error_not_found_heading": "This page is off the map.",
-	"error_back_home": "Back home"
+	"error_back_home": "Back home",
+	"work_project_5_detail_1": "Scan a receipt, share a link, and each person taps the items they had. No sign-in.",
+	"work_project_5_detail_2": "A SvelteKit app on Cloudflare Workers that also ships as native iOS and Android apps with Capacitor."
 }

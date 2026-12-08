@@ -7,6 +7,7 @@
 		details?: string[];
 		href?: string;
 		embed?: string;
+		icon?: string;
 		revealClass?: string;
 		metaBaffle?: boolean;
 	}
@@ -17,6 +18,7 @@
 		details = [],
 		href,
 		embed,
+		icon,
 		revealClass = 'reveal-2',
 		metaBaffle = false
 	}: Props = $props();
@@ -38,7 +40,11 @@
 	<div>
 		<h2 class="entry__title">
 			{#if href}
-				<a {href} target="_blank" rel="noopener noreferrer" data-baffle>{title}</a>
+				<a {href} target="_blank" rel="noopener noreferrer"
+					>{#if icon}<img class="favicon" src={icon} alt="" width="20" height="20" />{/if}<span
+						data-baffle>{title}</span
+					></a
+				>
 			{:else}
 				<span data-baffle>{title}</span>
 			{/if}
@@ -93,6 +99,15 @@
 		color: inherit;
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.16em;
+	}
+
+	.favicon {
+		display: inline;
+		width: 0.75em;
+		height: 0.75em;
+		margin-right: 0.35em;
+		vertical-align: -0.05em;
+		border-radius: 0.15em;
 	}
 
 	.entry__title a:hover {

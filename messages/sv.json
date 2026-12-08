@@ -19,11 +19,11 @@
 	"home_eyebrow": "Hej! Jag är",
 	"home_subtitle": "Fullstackutvecklare",
 	"home_about_heading": "Om mig",
-	"home_about_p1_before": "Jag är utvecklare på ",
-	"home_about_p1_after": ". Jag har erfarenhet av React/Svelte och TypeScript, men jag lär mig alltid nya saker. För mig är programmering inte bara ett yrke, utan en livslång hobby.",
-	"home_about_p2": "Jag går på utvecklingsrelaterade meetups och konferenser, lyssnar på poddar om utveckling och är alltid sugen på att prova nya saker, vilket gjorde att jag fastnade för React och Svelte tidigt.",
-	"home_about_p3": "Jag är amerikansk 🇺🇸 och kanadensisk 🇨🇦 medborgare, men just nu kallar jag Sverige 🇸🇪 mitt hem.",
-	"home_about_p4": "Jag tror starkt på långa perioder av ostört \"deep work\" för att få saker gjorda. Jag talar engelska som modersmål och japanska 🇯🇵 och svenska 🇸🇪 på konversationsnivå.",
+	"home_about_p1_before": "Jag är utvecklare och produktingenjör, just nu på ",
+	"home_about_p1_after": ". Jag har erfarenhet av React/Svelte och TypeScript. För mig är programmering inte bara ett yrke, utan en livslång hobby.",
+	"home_about_p2": "Jag älskar också film 🎬, litteratur 📚, tv-spel 🎮, klättring 🧗, resor ✈️ och språk 🗣️, och är nyfiken på nästan allt annat fascinerande i den här underbara världen.",
+	"home_about_p3": "Jag är amerikansk 🇺🇸 och kanadensisk 🇨🇦 medborgare, och jag har bott i båda länderna, i Sverige 🇸🇪 och i Japan 🇯🇵.",
+	"home_about_p4": "Jag talar engelska som modersmål, japanska 🇯🇵 och svenska 🇸🇪 på konversationsnivå, och jag lär mig spanska 🇪🇸.",
 	"home_skills_heading": "Färdigheter",
 	"home_skills_programming_languages": "Programmeringsspråk",
 	"home_skills_programming_languages_list": "TypeScript, JavaScript, HTML, CSS, Bash",
@@ -80,5 +80,7 @@
 	"error_not_found_title": "Sidan hittades inte",
 	"error_generic_title": "Något gick fel",
 	"error_not_found_heading": "Den här sidan ligger utanför kartan.",
-	"error_back_home": "Tillbaka hem"
+	"error_back_home": "Tillbaka hem",
+	"work_project_5_detail_1": "Skanna ett kvitto, dela en länk, och var och en trycker på det de åt. Ingen inloggning.",
+	"work_project_5_detail_2": "En SvelteKit-app på Cloudflare Workers som också finns som iOS- och Android-app med Capacitor."
 }

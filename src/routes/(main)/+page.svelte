@@ -14,6 +14,7 @@
 	import Hero from '$lib/Hero.svelte';
 	import SocialLinks from '$lib/SocialLinks.svelte';
 	import me from '$lib/assets/me.jpeg';
+	import glideIcon from '$lib/assets/favicons/glide.png';
 
 	// simple-icons has no LinkedIn mark.
 	const linkedin = {
@@ -48,7 +49,8 @@
 	<section class="about reveal reveal-2" aria-label={m.home_about_heading()}>
 		<img src={me} alt={m.profile_name()} width="576" height="546" decoding="async" />
 		<p>
-			<span data-baffle>{m.home_about_p1_before()}</span><a href="https://withglide.com/">Glide</a
+			<span data-baffle>{m.home_about_p1_before()}</span><a href="https://withglide.com/"
+				><img class="favicon" src={glideIcon} alt="" width="20" height="20" />Glide</a
 			><span data-baffle>{m.home_about_p1_after()}</span>
 		</p>
 		<p data-baffle>{m.home_about_p2()}</p>
@@ -102,6 +104,17 @@
 		color: var(--site-accent);
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.2em;
+	}
+
+	.about .favicon {
+		display: inline;
+		float: none;
+		width: 0.8em;
+		height: 0.8em;
+		margin: 0 0.25em 0 0;
+		vertical-align: -0.05em;
+		border-radius: 0.15em;
+		aspect-ratio: auto;
 	}
 
 	.about a:hover {

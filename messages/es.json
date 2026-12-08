@@ -19,11 +19,11 @@
 	"home_eyebrow": "Hola, soy",
 	"home_subtitle": "Desarrollador full-stack",
 	"home_about_heading": "Sobre mí",
-	"home_about_p1_before": "Actualmente soy desarrollador en ",
-	"home_about_p1_after": ". Tengo experiencia con React/Svelte y TypeScript, pero siempre estoy aprendiendo cosas nuevas. Para mí, programar no es solo una carrera, sino una afición de toda la vida.",
-	"home_about_p2": "Asisto a meetups y conferencias relacionadas con desarrollo, escucho podcasts de desarrollo y siempre tengo ganas de probar cosas nuevas, lo que hizo que me enganchara pronto a React y Svelte.",
-	"home_about_p3": "Soy ciudadano estadounidense 🇺🇸 y canadiense 🇨🇦, pero actualmente considero a Suecia 🇸🇪 mi hogar.",
-	"home_about_p4": "Creo firmemente en los largos periodos de \"trabajo profundo\" sin distracciones para sacar las cosas adelante. Hablo inglés de forma nativa y japonés 🇯🇵 y sueco 🇸🇪 con fluidez conversacional.",
+	"home_about_p1_before": "Soy desarrollador e ingeniero de producto, actualmente en ",
+	"home_about_p1_after": ". Tengo experiencia con React/Svelte y TypeScript. Para mí, programar no es solo una carrera, sino una afición de toda la vida.",
+	"home_about_p2": "También me encantan el cine 🎬, la literatura 📚, los videojuegos 🎮, la escalada 🧗, los viajes ✈️ y los idiomas 🗣️, y tengo curiosidad por casi todo lo fascinante de este maravilloso mundo.",
+	"home_about_p3": "Soy ciudadano estadounidense 🇺🇸 y canadiense 🇨🇦, y he vivido en ambos países, en Suecia 🇸🇪 y en Japón 🇯🇵.",
+	"home_about_p4": "Hablo inglés de forma nativa, japonés 🇯🇵 y sueco 🇸🇪 con fluidez conversacional, y estoy aprendiendo español 🇪🇸.",
 	"home_skills_heading": "Habilidades",
 	"home_skills_programming_languages": "Lenguajes de programación",
 	"home_skills_programming_languages_list": "TypeScript, JavaScript, HTML, CSS, Bash",
@@ -80,5 +80,7 @@
 	"error_not_found_title": "Página no encontrada",
 	"error_generic_title": "Algo salió mal",
 	"error_not_found_heading": "Esta página está fuera del mapa.",
-	"error_back_home": "Volver al inicio"
+	"error_back_home": "Volver al inicio",
+	"work_project_5_detail_1": "Escanea un recibo, comparte un enlace y cada persona toca lo que consumió. Sin registro.",
+	"work_project_5_detail_2": "Una app SvelteKit en Cloudflare Workers que también se publica como app nativa para iOS y Android con Capacitor."
 }
