@@ -101,6 +101,7 @@
 	}
 
 	.about a {
+		white-space: nowrap;
 		color: var(--site-accent);
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.2em;

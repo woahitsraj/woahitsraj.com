@@ -23,6 +23,9 @@
 		metaBaffle = false
 	}: Props = $props();
 
+	let firstWord = $derived(title.split(' ')[0]);
+	let rest = $derived(title.slice(firstWord.length));
+
 	function baffleAttributes(enabled: boolean) {
 		return enabled ? { 'data-baffle': true } : {};
 	}
@@ -41,9 +44,12 @@
 		<h2 class="entry__title">
 			{#if href}
 				<a {href} target="_blank" rel="noopener noreferrer"
-					>{#if icon}<img class="favicon" src={icon} alt="" width="20" height="20" />{/if}<span
-						data-baffle>{title}</span
-					></a
+					>{#if icon}<span class="nowrap"
+							><img class="favicon" src={icon} alt="" width="20" height="20" /><span data-baffle
+								>{firstWord}</span
+							></span
+						>{#if rest}<span data-baffle>{rest}</span>{/if}{:else}<span data-baffle>{title}</span
+						>{/if}</a
 				>
 			{:else}
 				<span data-baffle>{title}</span>
@@ -99,6 +105,10 @@
 		color: inherit;
 		text-decoration-thickness: 1px;
 		text-underline-offset: 0.16em;
+	}
+
+	.nowrap {
+		white-space: nowrap;
 	}
 
 	.favicon {
